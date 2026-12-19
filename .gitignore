@@ -1,0 +1,14 @@
+.build/
+.DS_Store
+*.app/
+*.dSYM/
+*.log
+*.keychain*
+*.p12
+*.pem
+.env
+.env.*
+!.env.example
+*.local
+*.xcuserstate
+xcuserdata/
